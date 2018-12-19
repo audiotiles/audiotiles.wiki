@@ -1,1 +1,2 @@
 # What is AudioTiles?
+AudioTiles is a customizeable sound utility that uses tiles to control playback of any sound file you desire. These can include ambience, sound effects, or anything you want to be able to play at the touch of a button. Arrangements of tiles can be saved and loaded from a file called a Layout. 
