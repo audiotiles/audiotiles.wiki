@@ -72,9 +72,12 @@ A **Layout** is a save file for an arrangement of tiles. Multiple Layouts can be
 
 The current tile arrangement can be saved into a Layout by following these steps:
 1. Tap the **Hamburger Drawer Menu** button in the **Top Menu Bar**:
+<img src="https://i.imgur.com/I9DZeRK.png" width="40%">
 2. Select **Save Layout**
-3. Use the **File Chooser** to choose a destination for your file (.layout will automatically be appended to the file name if it's not already there):
-4. Tap **Save**
+<img src="https://i.imgur.com/1dFVpXx.png" width="40%">
+3. Use the **File Chooser** to choose a destination for your file (.layout will automatically be appended to the file name if it's not already there). To enter the file name, tap the input field labeled "Layout" (*first input field from the top in the image below*):
+<img src="https://i.imgur.com/X6BWqC7.png" width="40%">
+4. Tap **Save** at the bottom of the screen.
 
 The corresponding tab in the **Layout Bar** should update to reflect the name of your newly saved layout. 
 
@@ -95,7 +98,16 @@ To Close the currently focused Layout:
 
 #### Navigating Layouts
 
-When multiple Layouts are open, the **Layout Bar** will show multiple tabs, one for each open layout. You can quickly switch between layouts by tapping the tabs in the Layout Bar. You can use, create, arrange, and edit tiles as normal in the the currently displayed layout. The tab corresponding to the currently focused layout will have it's name _underscored_.
+When multiple Layouts are opened, the **Layout Bar** will show multiple tabs, one for each open layout. You can quickly switch between layouts by tapping the tabs in the Layout Bar. You can use, create, arrange, and edit tiles as normal in the the currently displayed layout. The tab corresponding to the currently focused layout will have it's name _underscored_.
+
 ---
 ### Track View
+
+By default, Layouts are displayed in **Tile View**. This is the view in which you are likely to spend most of your time, playing sounds via tapping on tiles. AudioTiles also provides an additional view of your layout called **Track View**, which exposes some more precise playback controls in a play-list style UI. 
+
+
 ---
+
+### But Wait, There's More!
+
+AudioTiles offers many features beyond what are described on this page. To read more about what you can do with your tiles, check out the [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced) page.
