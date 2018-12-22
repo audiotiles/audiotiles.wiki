@@ -33,6 +33,7 @@ To move a tile, simply drag it with your finger **(You must be in Edit Mode)**:
 
 <img  style="display:inline-block;" src="https://i.imgur.com/ju4lZot.png" width="40%"><img style="display:inline-block;" src="https://i.imgur.com/g5qAIYx.png" width="40%">
 
+Repeat these steps to create as many tiles as you can fit on the screen. If you run out of space, you can always create another **Layout** and add more tiles (see the **Layouts** section of this page for more info).
 To map a sound and access the powerful customization options for a Tile, you need to open the tile's **Settings** screen. To access the Settings for a tile, tap the tile **while in Edit Mode**:
 
 <img src="https://i.imgur.com/QujF6gX.png" width="40%">
@@ -61,9 +62,10 @@ You should now be at the Settings screen for the tile, which will look something
 <img style="display:inline-block;" src="https://i.imgur.com/IxHlq7f.png" width="40%"><img style="display:inline-block;" src="https://i.imgur.com/qMVPEFF.png" width="40%">
 
 ---
-### Saving Layouts
+### Layouts
 ---
-### Navigating Layouts
+## Saving Layouts
+## Managing Layouts
 ---
 ### Track View
 ---
