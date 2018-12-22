@@ -52,8 +52,13 @@ You should now be at the Settings screen for the tile, which will look something
 
 <img src="https://i.imgur.com/QujF6gX.png" width="40%">
 
-To set the sound, tap the **Sound** input field:
+3. To set the sound, tap the **Sound** input field. This will bring you to the **File Chooser** screen to select a sound file to associate with the tile. 
 
+<img  style="display:inline-block;" src="https://i.imgur.com/3sCwChW.png" width="40%"><img style="display:inline-block;" src="https://i.imgur.com/W5IM7Fw.png" width="40%">
+
+4. The File Chooser screen can be used like a regular file browser. You can navigate using the path input (*left image*), and the results list will update as you navigate. To select a sound, tap the desired file in the results list (*right image*). The search input field can help you find a specific sound file within the current folder.
+ 
+<img style="display:inline-block;" src="https://i.imgur.com/IxHlq7f.png" width="40%"><img style="display:inline-block;" src="https://i.imgur.com/qMVPEFF.png" width="40%">
 
 ---
 ### Saving Layouts
