@@ -31,7 +31,7 @@ Newly created tiles will always appear in the upper right corner:
 
 To move a tile, simply drag it with your finger **(You must be in Edit Mode)**:
 
-<img src="https://i.imgur.com/ju4lZot.png" width="40%">
+<img  style="display:inline-block;" src="https://i.imgur.com/ju4lZot.png" width="40%"><img style="display:inline-block;" src="i.imgur.com/ju4lZot.png" width="40%">
 
 To map a sound and access the powerful customization options for a Tile, you need to open the tile's **Settings** screen. To access the Settings for a tile, tap the tile **while in Edit Mode**:
 
