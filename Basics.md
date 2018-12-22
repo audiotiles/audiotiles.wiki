@@ -72,11 +72,17 @@ A **Layout** is a save file for an arrangement of tiles. Multiple Layouts can be
 
 The current tile arrangement can be saved into a Layout by following these steps:
 1. Tap the **Hamburger Drawer Menu** button in the **Top Menu Bar**:
+
 <img src="https://i.imgur.com/I9DZeRK.png" width="40%">
+
 2. Select **Save Layout**
+
 <img src="https://i.imgur.com/1dFVpXx.png" width="40%">
+
 3. Use the **File Chooser** to choose a destination for your file (.layout will automatically be appended to the file name if it's not already there). To enter the file name, tap the input field labeled "Layout" (*first input field from the top in the image below*):
+
 <img src="https://i.imgur.com/X6BWqC7.png" width="40%">
+
 4. Tap **Save** at the bottom of the screen.
 
 The corresponding tab in the **Layout Bar** should update to reflect the name of your newly saved layout. 
@@ -87,8 +93,9 @@ To Load a previously saved Layout:
 3. Use the **File Chooser** to choose the source file
 4. Tap **Load**
 
-The app will load the layout and update the **Layout Bar** to include a tab for it.
+The app will load the layout and update the **Layout Bar** to include a tab for it:
 
+<img src="https://i.imgur.com/PozFMAf.png" width="40%">
 
 To Close the currently focused Layout:
 
@@ -100,12 +107,23 @@ To Close the currently focused Layout:
 
 When multiple Layouts are opened, the **Layout Bar** will show multiple tabs, one for each open layout. You can quickly switch between layouts by tapping the tabs in the Layout Bar. You can use, create, arrange, and edit tiles as normal in the the currently displayed layout. The tab corresponding to the currently focused layout will have it's name _underscored_.
 
+<img src="https://i.imgur.com/zGpQB9F.png" width="40%"><img src="https://i.imgur.com/Wk7q258.png" width="40%">
 ---
 ### Track View
 
-By default, Layouts are displayed in **Tile View**. This is the view in which you are likely to spend most of your time, playing sounds via tapping on tiles. AudioTiles also provides an additional view of your layout called **Track View**, which exposes some more precise playback controls in a play-list style UI. 
+By default, Layouts are displayed in **Tile View**. This is the view in which you are likely to spend most of your time, playing sounds via tapping on tiles. AudioTiles also provides an additional view of your layout called **Track View**, which exposes some more precise playback controls in a play-list style UI
 
+To toggle between the Track View and Tile View, tap the **View Toggle** in the Top Menu Bar:
 
+<img src="https://i.imgur.com/5SCVZTO.png" width="40%">
+
+This will switch between Tile View and Track View. The Track view (for a layout with many tiles) will look something like this:
+
+<img src="https://i.imgur.com/PozFMAf.png" width="40%">
+
+Each tile will have its own row in the Track view, with quick playback controls allowing you to stop, pause, restart, seek, and adjust volume on the fly. Additionally, up and down arrows in the upper right corner of a row will change the order for the tile in track view (and also it's layer in tile view, in case you have tiles beneath other tiles and want to bring them to the foreground). 
+
+To return to Tile View, simply tap the View Toggle again.
 ---
 
 ### But Wait, There's More!
