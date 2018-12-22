@@ -8,7 +8,7 @@ If you've made it this far, you're ready to dig in to some of the more detailed 
 
 The large majority of tile customization happens in the **Settings** screen. A screenshot of the full screen is below for reference:
 
-<img src="https://i.imgur.com/WhLchiA.png" width="40%">
+<img src="https://i.imgur.com/yhjeozK.png" width="40%">
 
 #### Look & Feel
 
