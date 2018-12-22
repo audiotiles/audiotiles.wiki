@@ -51,7 +51,7 @@ To map a sound to be played when a tile is tapped, you need to access the **Sett
 
 You should now be at the Settings screen for the tile, which will look something like this:
 
-<img src="https://i.imgur.com/QujF6gX.png" width="40%">
+<img src="https://i.imgur.com/n1atOB7.png" width="40%">
 
 3. To set the sound, tap the **Sound** input field. This will bring you to the **File Chooser** screen to select a sound file to associate with the tile. 
 
