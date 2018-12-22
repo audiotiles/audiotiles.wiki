@@ -1,5 +1,5 @@
 ## Getting Started
-Welcome to AudioTiles! If you haven't already, check out the [installation](https://github.com/audiotiles/audiotiles/wiki/Installation) page to get the app up and running on your Android device. 
+Welcome to **AudioTiles**! If you haven't already, check out the [installation](https://github.com/audiotiles/audiotiles/wiki/Installation) page to get the app up and running on your Android device. 
 
 
 **AudioTiles** is a soundboard-like application for creating highly customizable arrangements of buttons (called **tiles**) that can be mapped to play any on-device sound files (user provided or packaged with the app), allowing powerful control over playback and organization of sounds. Its primary use is in creating ambiance and adding sound effects to tabletop RPG, game nights, or other themed events. Let's take a look at what happens when you first run the app, then discuss how to create & arrange tiles, as well as map them to sound files on your device.
@@ -37,12 +37,24 @@ To map a sound and access the powerful customization options for a Tile, you nee
 
 <img src="https://i.imgur.com/QujF6gX.png" width="40%">
 
-This will bring you to the Settings screen for the tile you tapped. Here are many options for controlling the look & feel as well as playback behavior of the tile. See **Mapping Sounds** on this page or [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced) for more detailed descriptions of the features on this screen.
+This will bring you to the Settings screen for the tile you tapped. Here are many options for controlling the look & feel (label text & color, background color, tile size, etc) as well as playback behavior of the tile. See **Mapping Sounds** on this page or [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced) for more detailed descriptions of the features on this screen.
 
 <img src="https://i.imgur.com/n1atOB7.png" width="40%">
 
 ---
 ### Mapping Sounds
+
+To map a sound to be played when a tile is tapped, you need to access the **Settings** screen for that tile. To do this (assuming you have already created a tile):
+1. Make sure you are in **Edit Mode** (tap the Edit Mode button in the Top Menu Bar if you aren't)
+2. Tap the tile to access its Settings
+
+You should now be at the Settings screen for the tile, which will look something like this:
+
+<img src="https://i.imgur.com/QujF6gX.png" width="40%">
+
+To set the sound, tap the **Sound** input field:
+
+
 ---
 ### Saving Layouts
 ---
