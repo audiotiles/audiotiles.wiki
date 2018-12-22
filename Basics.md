@@ -13,13 +13,10 @@ Then, the app will proceed to an empty layout like the one below. Time to make s
 
 ### Creating and Arranging Tiles
 
-When creating and arranging tiles, it is often useful to be in **Edit Mode**. Edit Mode can be activated by pushing the Edit Mode toggle in the **Top Menu Bar**:
+When creating and arranging tiles, it is often useful to be in **Edit Mode**. Edit Mode can be activated by pushing the Edit Mode toggle in the **Top Menu Bar**. When in Edit Mode, you will see a faint grid to help in planning tile arrangements. Tile sizes will always be in grid units: 
 
-<img src="https://i.imgur.com/Mc2wrcA.png" width="40%">
-
-When in Edit Mode, you will see a faint grid to help in planning tile arrangements. Tile sizes will always be in grid units: 
-
-<img src="https://i.imgur.com/dkDrvDZ.png" width="40%">
+<img style="display:inline-block;"  src="https://i.imgur.com/Mc2wrcA.png" width="40%"><img 
+ style="display:inline-block;" src="https://i.imgur.com/dkDrvDZ.png" width="40%">
 
 To add a tile, tap the Add Tile button in the Top Menu Bar:
 
@@ -31,7 +28,7 @@ Newly created tiles will always appear in the upper right corner:
 
 To move a tile, simply drag it with your finger **(You must be in Edit Mode)**:
 
-<img  style="display:inline-block;" src="https://i.imgur.com/ju4lZot.png" width="40%"><img style="display:inline-block;" src="i.imgur.com/ju4lZot.png" width="40%">
+<img  style="display:inline-block;" src="https://i.imgur.com/ju4lZot.png" width="40%"><img style="display:inline-block;" src="https://i.imgur.com/g5qAIYx.png" width="40%">
 
 To map a sound and access the powerful customization options for a Tile, you need to open the tile's **Settings** screen. To access the Settings for a tile, tap the tile **while in Edit Mode**:
 
