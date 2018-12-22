@@ -95,7 +95,7 @@ To Load a previously saved Layout:
 
 The app will load the layout and update the **Layout Bar** to include a tab for it:
 
-<img src="https://i.imgur.com/PozFMAf.png" width="40%">
+<img src="https://i.imgur.com/Wk7q258.png" width="40%">
 
 To Close the currently focused Layout:
 
@@ -124,6 +124,7 @@ This will switch between Tile View and Track View. The Track view (for a layout 
 Each tile will have its own row in the Track view, with quick playback controls allowing you to stop, pause, restart, seek, and adjust volume on the fly. Additionally, up and down arrows in the upper right corner of a row will change the order for the tile in track view (and also it's layer in tile view, in case you have tiles beneath other tiles and want to bring them to the foreground). 
 
 To return to Tile View, simply tap the View Toggle again.
+
 ---
 
 ### But Wait, There's More!
