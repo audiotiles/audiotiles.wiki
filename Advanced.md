@@ -6,8 +6,12 @@ If you've made it this far, you're ready to dig in to some of the more detailed 
 
 ### Tile Customization
 
+The large majority of tile customization happens in the **Settings** screen. A screenshot of the full screen is below for reference:
+<img src="https://i.imgur.com/WhLchiA.png" width="40%">
 
-#### Aesthetics 
+#### Look & Feel
+
+On the settings screen, there are several options for controlling the look & feel of tiles. They are listed below in the order they appear on the Settings Screen:
 
 #### Playback Options
 
