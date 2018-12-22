@@ -1,6 +1,9 @@
 ## Getting Started
 Welcome to AudioTiles! If you haven't already, check out the [installation](https://github.com/audiotiles/audiotiles/wiki/Installation) page to get the app up and running on your Android device. 
 
+
+**AudioTiles** is a soundboard-like application for creating highly customizable arrangements of buttons (called **tiles**) that can be mapped to play any on-device sound files (user provided or packaged with the app), allowing powerful control over playback and organization of sounds. Its primary use is in creating ambiance and adding sound effects to tabletop RPG, game nights, or other themed events. Let's take a look at what happens when you first run the app, then discuss how to create & arrange tiles, as well as map them to sound files on your device.
+
 #### First Run
 When the app opens for the first time, you will be greeted with a tutorial. You can page through to see the basic features or exit, after which the app will ask you if you'd like to extract an example layout and sound pack. **This is how you can access the free sounds** that come with the app. If you do not choose to do this now, you will have to manually delete your profile.json in the app's persistent data folder to get the prompt to come up again if you want to extract the sound 
 pack at a later time.
@@ -34,7 +37,9 @@ To map a sound and access the powerful customization options for a Tile, you nee
 
 <img src="https://i.imgur.com/QujF6gX.png" width="40%">
 
-This will bring you to the Settings screen for the tile you tapped. Here are many options for controlling the look & feel as well as playback behavior of the tile. See **Maping Sounds** or [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced) for more detailed descriptions of the features on this screen.
+This will bring you to the Settings screen for the tile you tapped. Here are many options for controlling the look & feel as well as playback behavior of the tile. See **Mapping Sounds** on this page or [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced) for more detailed descriptions of the features on this screen.
+
+<img src="https://i.imgur.com/n1atOB7.png" width="40%">
 
 ---
 ### Mapping Sounds
