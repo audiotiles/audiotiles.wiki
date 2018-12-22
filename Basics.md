@@ -29,6 +29,16 @@ Newly created tiles will always appear in the upper right corner:
 
 <img src="https://i.imgur.com/W4njBAC.png" width="40%">
 
+To move a tile, simply drag it with your finger **(You must be in Edit Mode)**:
+
+<img src="https://i.imgur.com/ju4lZot.png" width="40%">
+
+To map a sound and access the powerful customization options for a Tile, you need to open the tile's **Settings** screen. To access the Settings for a tile, tap the tile **while in Edit Mode**:
+
+<img src="https://i.imgur.com/QujF6gX.png" width="40%">
+
+This will bring you to the Settings screen for the tile you tapped. Here are many options for controlling the look & feel as well as playback behavior of the tile. See **Maping Sounds** or [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced) for more detailed descriptions of the features on this screen.
+
 ---
 ### Mapping Sounds
 ---
