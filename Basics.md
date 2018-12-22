@@ -64,10 +64,38 @@ You should now be at the Settings screen for the tile, which will look something
 5. Once you have the desired sound file selected and its name appears above the path input field, tap the **Load** button to load the file. **Supported formats include MP3, OGG, AIFF, and WAV**
 ---
 ### Layouts
+
 A **Layout** is a save file for an arrangement of tiles. Multiple Layouts can be opened at once, and behave like tabs in a file editor. This enables you to quickly switch back and forth between Layouts to control the playback of one or more tiles from multiple layouts at once. Layouts are stored as .layout files in the app's data folder on your device (underneath files/layouts by default). Layouts are formatted as plain text **json**, ready for direct editing by those who desire (see [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced) for an example).
+
 ---
-#### Saving Layouts
-#### Managing Layouts
+#### Layout Management
+
+The current tile arrangement can be saved into a Layout by following these steps:
+1. Tap the **Hamburger Drawer Menu** button in the **Top Menu Bar**:
+2. Select **Save Layout**
+3. Use the **File Chooser** to choose a destination for your file (.layout will automatically be appended to the file name if it's not already there):
+4. Tap **Save**
+
+The corresponding tab in the **Layout Bar** should update to reflect the name of your newly saved layout. 
+
+To Load a previously saved Layout:
+1. Tap the **Hamburger Drawer Menu** button in the **Top Menu Bar**:
+2. Select **Load Layout**
+3. Use the **File Chooser** to choose the source file
+4. Tap **Load**
+
+The app will load the layout and update the **Layout Bar** to include a tab for it.
+
+
+To Close the currently focused Layout:
+
+1. Tap the **Hamburger Drawer Menu** button in the **Top Menu Bar**:
+2. Select **Close Layout**
+3. A confirmation dialog will prompt you to ensure all desired changes have been saved before closing. If you are sure you have the layout saved as you want it, tap **OK** to close the layout.
+
+#### Navigating Layouts
+
+When multiple Layouts are open, the **Layout Bar** will show multiple tabs, one for each open layout. You can quickly switch between layouts by tapping the tabs in the Layout Bar. You can use, create, arrange, and edit tiles as normal in the the currently displayed layout. The tab corresponding to the currently focused layout will have it's name _underscored_.
 ---
 ### Track View
 ---
