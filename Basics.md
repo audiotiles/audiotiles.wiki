@@ -61,11 +61,13 @@ You should now be at the Settings screen for the tile, which will look something
  
 <img style="display:inline-block;" src="https://i.imgur.com/IxHlq7f.png" width="40%"><img style="display:inline-block;" src="https://i.imgur.com/qMVPEFF.png" width="40%">
 
+5. Once you have the desired sound file selected and its name appears above the path input field, tap the **Load** button to load the file. **Supported formats include MP3, OGG, AIFF, and WAV**
 ---
 ### Layouts
+A **Layout** is a save file for an arrangement of tiles. Multiple Layouts can be opened at once, and behave like tabs in a file editor. This enables you to quickly switch back and forth between Layouts to control the playback of one or more tiles from multiple layouts at once. Layouts are stored as .layout files in the app's data folder on your device (underneath files/layouts by default). Layouts are formatted as plain text **json**, ready for direct editing by those who desire (see [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced) for an example).
 ---
-## Saving Layouts
-## Managing Layouts
+#### Saving Layouts
+#### Managing Layouts
 ---
 ### Track View
 ---
