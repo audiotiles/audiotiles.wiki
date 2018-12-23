@@ -17,7 +17,7 @@ On the settings screen, there are several options for controlling the look & fee
 
 |Wrap | Single Line | Truncate|
 |--- | --- | ---|
-|<img src="https://i.imgur.com/Ji7gIxf.png" width="30%">|<img src="https://i.imgur.com/nX9qL1A.png" width="30%"> |<img src="https://i.imgur.com/ZDmIy4y.png" width="30%">|
+|<img src="https://i.imgur.com/Ji7gIxf.png" width="90%">|<img src="https://i.imgur.com/nX9qL1A.png" width="90%"> |<img src="https://i.imgur.com/ZDmIy4y.png" width="90%">|
 
 2. **Label Orientation**: This setting determines the direction in which label text is displayed. If set to _Vert UP_, the text will read from bottom to top, and if set to _Vert DOWN_, the text will read from top to bottom.
 3. **Label Size**: Allows the user to set a font size. Ignored if **Auto Size** is enabled.
