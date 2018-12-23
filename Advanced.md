@@ -19,7 +19,12 @@ On the settings screen, there are several options for controlling the look & fee
 |--- | --- | ---|
 |<img src="https://i.imgur.com/Ji7gIxf.png" width="90%">|<img src="https://i.imgur.com/nX9qL1A.png" width="90%"> |<img src="https://i.imgur.com/ZDmIy4y.png" width="90%">|
 
-2. **Label Orientation**: This setting determines the direction in which label text is displayed. If set to _Vert UP_, the text will read from bottom to top, and if set to _Vert DOWN_, the text will read from top to bottom.
+2. **Label Orientation**: This setting determines the direction in which label text is displayed. If set to _Horizontal_, text will be displayed normally from right to left. If set to _Vert UP_, the text will read from bottom to top, and if set to _Vert DOWN_, the text will read from top to bottom.
+
+|Horizontal| Single Line | Truncate|
+|--- | --- | ---|
+|<img src="https://i.imgur.com/Ji7gIxf.png" width="90%">|<img src="https://i.imgur.com/9AwrlGG.png" width="90%"> |<img src="https://i.imgur.com/g0CVQeO.png" width="90%">|
+
 3. **Label Size**: Allows the user to set a font size. Ignored if **Auto Size** is enabled.
 4. **Auto Size Label Text**: when enabled (enabled by default), this toggle sizes the text to neatly fit inside the tile boundary. If disabled, Allows overflowing / truncation of the text depending on **Label Sizing** (see item 1 in this list). 
 5. **Label Color**: Allows the user to set a color for the label text. Tapping the displayed color box will open a color chooser like the one for **Background Color** to pick a color (supports HTML hex notation)
