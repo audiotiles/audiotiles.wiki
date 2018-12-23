@@ -5,9 +5,3 @@ Welcome to the AudioTiles wiki! The purpose of this wiki is to document AudioTil
 ### [Basics](https://github.com/audiotiles/audiotiles/wiki/Basics)
 ### [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced)
 ### [Support & Feedback](https://github.com/audiotiles/audiotiles/wiki/Support)
-
-<img src="https://i.imgur.com/mS5Db0S.gif">
-
-<img src="https://i.imgur.com/k88Hx8c.gif">
-
-<img src="https://i.imgur.com/ws7EYoG.gif">
