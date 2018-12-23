@@ -55,7 +55,7 @@ Also on the settings screen are a number of options to control the playback of a
 
 #### Copy, Paste, Delete
 
-Tiles can be copied, pasted, and deleted right from the Tile View. To copy a tile, long press the tile until the **Tile Side Menu** appears. Then tap **Copy Tile**. To paste, long press anywhere in an empty spot of the Tile View workspace until the **Tile View Side Menu** appears. Then, tap **Paste Tile**. You can also paste the last deleted tile as a convenience for accidental deletions.
+Tiles can be copied, pasted, and deleted right from the Tile View. To copy a tile, long press the tile until the **Tile Side Menu** appears. Then tap **Copy Tile**. To paste, long press anywhere in an empty spot of the Tile View workspace until the **Tile View Side Menu** appears. Then, tap **Paste Tile**. There is also an option to delete in the tile side menu. As a result, there is alsy a **Paste Last Deleted Tile** action as a convenience for accidental deletions (you can also delete a tile from the settings screen).
 
 #### Loading All Sounds from a Folder
 
@@ -67,9 +67,137 @@ There are a couple ways to avoid tediously creating tiles for each sound from a 
 
 #### Duplicating a Layout
 
+To duplicate a layout, simply navigate using your file browser of choice to the layout file, and copy it to a different name. It may then be opened and edited separately from the original. 
+
 #### Load all Layouts in a folder
 
+To avoid tediously opening many layouts from a set you have created, AudioTiles provides a **Load Layouts from Folder** option in the **Hamburger Drawer Menu**. Simply open the menu (top right button in the Top Menu Bar), tap **Load Layouts from Folder** and use the file chooser to select a directory. All compatible layout files will be opened and appear in your Layout Bar. Particularly useful for GM's quick loading of all the layouts that correspond to one of their many campaigns.
+
 #### Layout Format (JSON)
+
+For the super users out there, layout files are nothing more than json that specify tile positions & configuration. For your convenience, below is a screenshot of an example layout and corresponding json for the .layout file:
+
+<img src="https://i.imgur.com/OAqhI9V.png" width="50%">
+
+JSON Code:
+`{
+   "tiles":[
+      {
+         "x":0,
+         "y":0,
+         "w":4,
+         "h":4,
+         "color":"FFC3D7",
+         "labelColor":"000000",
+         "sound":"[persistentData]/starter_pack/bard_song.mp3",
+         "label":"Bardic Inspiration",
+         "labelWrap":1,
+         "labelSize":36,
+         "autoLabelSize":true,
+         "labelOrientation":0,
+         "loop":true,
+         "touchBehavior":0,
+         "fadeIn":0.0,
+         "fadeOut":0.0,
+         "volume":0.422066330909729
+      },
+      {
+         "x":6,
+         "y":4,
+         "w":4,
+         "h":4,
+         "color":"4A66FF",
+         "labelColor":"000000",
+         "sound":"[persistentData]/starter_pack/storm_CC.mp3",
+         "label":"Storm",
+         "labelWrap":1,
+         "labelSize":36,
+         "autoLabelSize":true,
+         "labelOrientation":0,
+         "loop":false,
+         "touchBehavior":0,
+         "fadeIn":0.0,
+         "fadeOut":0.0,
+         "volume":1.0
+      },
+      {
+         "x":-1,
+         "y":4,
+         "w":4,
+         "h":4,
+         "color":"FD3B3B",
+         "labelColor":"000000",
+         "sound":"[persistentData]/starter_pack/combat_ambience.mp3",
+         "label":"Combat",
+         "labelWrap":1,
+         "labelSize":36,
+         "autoLabelSize":true,
+         "labelOrientation":0,
+         "loop":false,
+         "touchBehavior":0,
+         "fadeIn":0.0,
+         "fadeOut":0.0,
+         "volume":1.0
+      },
+      {
+         "x":9,
+         "y":0,
+         "w":4,
+         "h":4,
+         "color":"FFB721",
+         "labelColor":"000000",
+         "sound":"[persistentData]/starter_pack/tavern_CC.mp3",
+         "label":"Tavern Ambience",
+         "labelWrap":1,
+         "labelSize":36,
+         "autoLabelSize":true,
+         "labelOrientation":0,
+         "loop":true,
+         "touchBehavior":0,
+         "fadeIn":0.0,
+         "fadeOut":0.0,
+         "volume":1.0
+      },
+      {
+         "x":0,
+         "y":9,
+         "w":4,
+         "h":1,
+         "color":"FFF6D0",
+         "labelColor":"000000",
+         "sound":"[persistentData]/starter_pack/punch_CC.mp3",
+         "label":"Punch",
+         "labelWrap":1,
+         "labelSize":36,
+         "autoLabelSize":true,
+         "labelOrientation":0,
+         "loop":false,
+         "touchBehavior":0,
+         "fadeIn":0.0,
+         "fadeOut":0.0,
+         "volume":1.0
+      },
+      {
+         "x":6,
+         "y":9,
+         "w":4,
+         "h":1,
+         "color":"D1D1D1",
+         "labelColor":"000000",
+         "sound":"[persistentData]/starter_pack/sword_CC.mp3",
+         "label":"Sword",
+         "labelWrap":1,
+         "labelSize":36,
+         "autoLabelSize":true,
+         "labelOrientation":0,
+         "loop":false,
+         "touchBehavior":0,
+         "fadeIn":0.0,
+         "fadeOut":0.0,
+         "volume":1.0
+      }
+   ]
+}`
 
 #### Path Aliasing
 
