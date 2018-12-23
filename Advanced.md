@@ -206,7 +206,7 @@ JSON Code:
 
    ]
 
-}`
+}'
 
 #### Path Aliasing
 
