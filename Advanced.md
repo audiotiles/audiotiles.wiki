@@ -29,11 +29,15 @@ On the settings screen, there are several options for controlling the look & fee
 4. **Auto Size Label Text**: when enabled (enabled by default), this toggle sizes the text to neatly fit inside the tile boundary. If disabled, Allows overflowing / truncation of the text depending on **Label Sizing** (see item 1 in this list). 
 5. **Label Color**: Allows the user to set a color for the label text. Tapping the displayed color box will open a color chooser like the one for **Background Color** to pick a color (supports HTML hex notation)
 
-<img src="https://i.imgur.com/a7uckKm.png" width="70%">
+<img src="https://i.imgur.com/a7uckKm.png" width="50%">
 
-6. **Tile Width/Height**: These settings allow the user to set the width and height (in grid units) 
+6. **Tile Width/Height**: These settings allow the user to set the width and height (in grid units). In the example below, the width has been set to 4, and the height to 2: 
 
-<img src="https://i.imgur.com/wsPNDHl.png" width="70%">
+<img src="https://i.imgur.com/wsPNDHl.png" width="50%">
+
+7.**Background Color**: Allows the user to specify a color for the background of a tile. 
+
+<img src="https://i.imgur.com/gX5QtKH.png" width="50%">
 
 #### Playback Options
 
