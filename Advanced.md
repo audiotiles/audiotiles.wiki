@@ -55,13 +55,19 @@ Also on the settings screen are a number of options to control the playback of a
 
 #### Copy, Paste, Delete
 
+Tiles can be copied, pasted, and deleted right from the Tile View. To copy a tile, long press the tile until the **Tile Side Menu** appears. Then tap **Copy Tile**. To paste, long press anywhere in an empty spot of the Tile View workspace until the **Tile View Side Menu** appears. Then, tap **Paste Tile**. You can also paste the last deleted tile as a convenience for accidental deletions.
+
 #### Loading All Sounds from a Folder
 
+There are a couple ways to avoid tediously creating tiles for each sound from a set they have already organized into a folder on their device. One is to generate your own json and save it to a layout file, but for the less programatically inclined, AudioTiles has a **Add All Sounds from Folder** option in the **Hamburger Drawer Menu**. This will allow you to select a directory, from which all compatible sound files will automatically be loaded into tiles on the layout. **NOTE**: The tiles will initially be stacked on top of one another, and will need to be moved in the Tile View.
+ 
 ---
 
 ### Advanced Layout Management
 
 #### Duplicating a Layout
+
+#### Load all Layouts in a folder
 
 #### Layout Format (JSON)
 
