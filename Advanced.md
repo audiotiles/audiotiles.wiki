@@ -35,11 +35,19 @@ On the settings screen, there are several options for controlling the look & fee
 
 <img src="https://i.imgur.com/wsPNDHl.png" width="50%">
 
-7.**Background Color**: Allows the user to specify a color for the background of a tile. 
+7. **Background Color**: Allows the user to specify a color for the background of a tile. 
 
 <img src="https://i.imgur.com/gX5QtKH.png" width="50%">
 
 #### Playback Options
+
+Also on the settings screen are a number of options to control the playback of a sound for a specific tile. They are detailed below in the order they appear on the settings screen:
+1. **Fade In/Out**: Allows the user to specify a Fade in / out duration for the sound to be played, in seconds. This will linearly ramp up the volume from 0 to **Volume** (that is, whatever the user has set the playback volume slider to be) over the course of **Fade In** seconds at the beginning of playback, and from **Volume** to 0 at the end of playback. Note that this behavior is not restricted to only the beginning and ends of the sound file itself, but will also apply if the tile is tapped during playback (for example, if the tile playback behavior is set to pause the sound if already playing, and a Fade Out duration has been set, the audio will fade out and then pause, and similarly from resuming paused playback for Fade In).  
+2. **When Tile is Touched**: This specifies the playback behavior for the sound upon tapping the tile. If the sound is not currently playing, touching a tile always initiates playback. For when a sound is being played, 3 options are available:
+..* **Stop**: The playback stops and the play position is set to the beginning of the sound clip. Touching the tile again will start playback from the beginning. 
+..* **Pause**: The playback stops and the play position is left where it was. Touching the tile again will resume playback from the stopped position.
+..* **Restart**: Most useful for sound effects or virtual instruments, the playback stops and immediately begins again at the beginning of the clip. 
+3. **Loop** Toggle: When enabled, a tile will loop playback of the audio clip (that is, begin playing from the beginning immediately upon reaching the end of the clip).
 
 ---
 
