@@ -4,4 +4,4 @@ AudioTiles is a customizeable sound utility that uses **Tiles** to control playb
 
 <img src="https://i.imgur.com/k88Hx8c.gif">
 
-<img src="https://i.imgur.com/mS5Db0S.gif">
+<img src="https://i.imgur.com/OsCUHMv.gif">
