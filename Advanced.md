@@ -80,6 +80,7 @@ For the super users out there, layout files are nothing more than json that spec
 <img src="https://i.imgur.com/OAqhI9V.png" width="50%">
 
 JSON Code:
+
 {
 
    "tiles":[
