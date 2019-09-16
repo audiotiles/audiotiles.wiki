@@ -63,6 +63,13 @@ You should now be at the Settings screen for the tile, which will look something
 
 5. Once you have the desired sound file selected and its name appears above the path input field, tap the **Load** button to load the file. **Supported formats include MP3, OGG, AIFF, and WAV**
 ---
+### Sound Packs
+Fresh out of sound files? No problem, you can use ours! AudioTiles currently comes with 2 free sound packs you can extract and use in your layouts. To get a sound pack...
+1. Go to the *Hamburger Drawer*, select *Sound Packs*. There you should see the following menu:
+<img style="display:inline-block;" src="https://i.imgur.com/MaH84oJ.png" width="40%"><img style="display:inline-block;" src="https://i.imgur.com/qMVPEFF.png" width="40%">
+2. To download / extract a sound pack, click the download icon on the right. The sound files for the free packs (which come built into the app) will extract to the AudioTiles files directory on the device (should be something like /storage/emulated/0/Android/data/com.bearcrow.audiotiles/files/packs/<sound_pack_name>/sounds). They also each come with a free layout that is extracted to the /files/packs/<sound_pack_name>/layouts/ folder! 
+3. The sounds are ready to map normally.
+---
 ### Layouts
 
 A **Layout** is a save file for an arrangement of tiles. Multiple Layouts can be opened at once, and behave like tabs in a file editor. This enables you to quickly switch back and forth between Layouts to control the playback of one or more tiles from multiple layouts at once. Layouts are stored as .layout files in the app's data folder on your device (underneath files/layouts by default). Layouts are formatted as plain text **json**, ready for direct editing by those who desire (see [Advanced Features](https://github.com/audiotiles/audiotiles/wiki/Advanced) for an example).
