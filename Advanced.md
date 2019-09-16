@@ -61,6 +61,9 @@ Tiles can be copied, pasted, and deleted right from the Tile View. To copy a til
 
 There are a couple ways to avoid tediously creating tiles for each sound from a set they have already organized into a folder on their device. One is to generate your own json and save it to a layout file, but for the less programatically inclined, AudioTiles has a **Add All Sounds from Folder** option in the **Hamburger Drawer Menu**. This will allow you to select a directory, from which all compatible sound files will automatically be loaded into tiles on the layout. **NOTE**: The tiles will initially be stacked on top of one another, and will need to be moved in the Tile View.
  
+### Playing All Sounds in a Layout
+
+Sounds can be organized into layouts in such a way that a layout can comprise a "scene", consisting of ambiences and sound effects on randomized loops. Consequently, activating a full scene can be cumbersome if you were to need to tap each tile individually to start its sound. Conveniently, you can activate all tiles in a layout simply by tapping the layout button in the layout list once the layout has already been opened, allowing the capability to switch from scene to scene quickly by using the Stop All button in the main menu, and then double-tapping the desired layout button.
 ---
 
 ### Advanced Layout Management
