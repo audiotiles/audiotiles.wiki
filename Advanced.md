@@ -81,7 +81,7 @@ To avoid tediously opening many layouts from a set you have created, AudioTiles 
 For the super users out there, layout files are nothing more than json that specify tile positions & configuration. For your convenience, below is a screenshot of an example layout and corresponding json for the .layout file:
 
 <img src="https://i.imgur.com/OAqhI9V.png" width="50%">
-`
+
 JSON Code:
 
 {
@@ -211,7 +211,7 @@ JSON Code:
    ]
 
 }
-`
+
 #### Path Aliasing
 
 If you're one of the folks who likes to edit JSON, but hates having to remember / type long paths, AudioTiles provides a path alias **[persistent]** for the app's data folder on Android. For example, instead of **/path/to/Android/data/com.BearCrow.audiotiles/files/**/sounds/mysound.mp3, simply write [persistent]/sounds/mysound.mp3. Made my life a lot easier, hope it does for some other people out there as well!
