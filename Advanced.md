@@ -64,7 +64,7 @@ There are a couple ways to avoid tediously creating tiles for each sound from a 
 ### Playing All Sounds in a Layout
 
 Sounds can be organized into layouts in such a way that a layout can comprise a "scene", consisting of ambiences and sound effects on randomized loops. Consequently, activating a full scene can be cumbersome if you were to need to tap each tile individually to start its sound. Conveniently, you can activate all tiles in a layout simply by tapping the layout button in the layout list once the layout has already been opened, allowing the capability to switch from scene to scene quickly by using the Stop All button in the main menu, and then double-tapping the desired layout button.
----
+
 
 ### Advanced Layout Management
 
