@@ -134,7 +134,10 @@ Each tile will have its own row in the Track view, with quick playback controls 
 To return to Tile View, simply tap the View Toggle again.
 
 #### Playlist Mode
-As of AudioTiles 2.0, you can now switch your layout between normal mode and **Playlist Mode**. Playlist mode will play your sounds one at a time, in the order they appear in the Track View. This is useful if you have a set of ambience files you want to play one after the next. To toggle playlist mode on/off, Long press the Layout tab you want to switch, then tap the Playlist Mode option from the menu. When in Playlist Mode, the Layout will appear as below, with playback controls for the currently active track pinned at the top of the list:
+
+As of AudioTiles 2.0, you can now switch your layout between normal mode and **Playlist Mode**. Playlist mode will play your sounds one at a time, in the order they appear in the Track View. This is useful if you have a set of ambience files you want to play one after the next. 
+
+To toggle playlist mode on/off, Long press the Layout tab you want to switch, then tap the Playlist Mode option from the menu. When in Playlist Mode, the Layout will appear as below, with playback controls for the currently active track pinned at the top of the list:
 <img src="https://i.imgur.com/JF62dA1.png" width="40%">
 ---
 
