@@ -52,6 +52,7 @@ Also on the settings screen are a number of options to control the playback of a
 #### Sound Type
 
 AudioTiles 2.0 introduces the concept of **Sound Types**, which helps the user optimize tile performance. A tile can be set to one of two Sound Types: **Ambience** or **Effect**. These correspond to the two types of playback engines in Android: one for short clips (such as sound effects) that are fully loaded into memory, and one for longer files that are streamed so they take up less space in memory. Setting tiles to the appropriate Sound Type will help avoid using more memory than necessary, allowing you to have more layouts (and more tiles) loaded at a time. For short sounds such as sound effects, choose the **Effect** type, and for longer sounds like ambiences, choose the **Ambience** type. 
+
 ---
 
 ### Tile Management
