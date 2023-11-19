@@ -74,6 +74,7 @@ Fresh out of sound files? No problem, you can use ours! AudioTiles currently com
 ### Sound File Location Management
 
 Android frequently changes the way apps can authorize themselves to access files. As of 11/19/2023 apps targeting the current API must request explicit permission from the user to access files by file type to access files outside their special app folder created by android for the app. As a result, where you place your files on your device matters greatly and can prevent AudioTiles from being able to load them. The safest way to ensure your sound files are available to AudioTiles is to place them in the aforementioned special folder. For most devices this will look something like `/storage/emulated/0/Android/data/com.bearcrowstudios.AudioTiles/files/`. This is also where any downloaded sound packs & layouts you save will be placed and is guaranteed to be readable by the app without any extra permissions. As of this writing, the app is designed to ask for permissions to externally stored audio files as well. This has been tested with the downloads folder across several devices & android versions (`/storage/emulated/0/Android/Download`) but if you are having trouble loading sound files and have placed them in a location other than the two listed, first verify you can load sounds from one of these locations and manage your file locations accordingly.  
+
 ---
 ### Layouts
 
