@@ -47,7 +47,8 @@ Also on the settings screen are a number of options to control the playback of a
 ..* **Stop**: The playback stops and the play position is set to the beginning of the sound clip. Touching the tile again will start playback from the beginning. 
 ..* **Pause**: The playback stops and the play position is left where it was. Touching the tile again will resume playback from the stopped position.
 ..* **Restart**: Most useful for sound effects or virtual instruments, the playback stops and immediately begins again at the beginning of the clip. 
-3. **Loop** Toggle: When enabled, a tile will loop playback of the audio clip (that is, begin playing from the beginning immediately upon reaching the end of the clip).
+3. **Loop** Toggle: When enabled, a tile will loop playback of the audio clip (that is, begin playing from the beginning immediately upon reaching the end of the clip). 
+4. **Loop Interval**: As of AudioTiles 2.0 you have the ability to add a randomized intermittent wait period before replays of the sound. This enables the creation of procedurally generated soundscapes where you can layer sound effects for a more unique, natural feel. For example, instead of a long, fixed jungle ambience track that loops, you could create one out of multiple small sound bytes (bird calls, leave rustles, bug chirps, etc) that repeat randomly, creating a new experience each time. The Loop Interval takes 2 values which show as " X +/- Y". Interpret this as " wait X seconds give or take Y seconds between each replay of the sound". For these settings to take effect, the loop checkbox must be checked (the box is on the far right of the loop field). The actual wait between each replay will be sampled from this setting.
 
 #### Sound Type
 
